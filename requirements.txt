@@ -1,0 +1,9 @@
+langchain
+langchain-google-genai
+pandas
+matplotlib
+plotly
+gradio
+python-dotenv
+openpyxl
+tabulate
